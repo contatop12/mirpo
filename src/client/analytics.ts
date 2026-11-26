@@ -1,9 +1,11 @@
 import { track } from './util.ts';
+import { isDenied } from './consent.ts';
 
 /** Carrega o GTM só após a primeira interação (ou 5 s ocioso): não pesa no LCP/INP. */
 export const initAnalytics = (): void => {
   const id = window.MIRPO?.gtm;
-  if (id) {
+  // Com recusa guardada (aviso de cookies), o GTM não é carregado em página nenhuma.
+  if (id && !isDenied()) {
     let loaded = false;
     const load = (): void => {
       if (loaded) return;

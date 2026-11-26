@@ -219,7 +219,14 @@ const floating = (): Safe => html`<a class="fab" href="${whatsappLink()}" data-f
   <a href="${whatsappLink()}" data-track="whatsapp-actionbar">${icon('whatsapp')}WhatsApp</a>
   <a href="/orcamento/">${icon('receipt')}Orçamento</a>
 </nav>
-<div class="toast" role="status" aria-live="polite" data-toast></div>`;
+<div class="toast" role="status" aria-live="polite" data-toast></div>
+<div class="consent-bar" role="region" aria-label="Aviso de cookies" data-consent hidden>
+  <p>Usamos cookies para medir a audiência do site e melhorar sua experiência. <a href="/politica-de-privacidade/">Política de Privacidade</a></p>
+  <div class="consent-bar__actions">
+    <button type="button" class="btn btn--signal btn--sm" data-consent-accept>Aceitar</button>
+    <button type="button" class="consent-bar__deny" data-consent-deny>Recusar</button>
+  </div>
+</div>`;
 
 export const breadcrumbs = (crumbs: Crumb[]): Safe =>
   html`<nav class="crumbs" aria-label="Você está em"><ol>${crumbs.map((c, i) =>

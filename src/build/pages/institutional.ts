@@ -355,7 +355,7 @@ ${pageHero({ crumbs, title: 'Política de privacidade', lede: 'Como tratamos os 
     <h2>Como o envio funciona</h2>
     <p>Ao enviar, os dados do formulário são registrados no sistema de atendimento da Mirpo, operado por fornecedores contratados para isso, para que a equipe comercial acompanhe o seu pedido. A resposta chega pelo telefone ou pelo e-mail que você informar. Para agilizar pedidos futuros, nome, telefone, e-mail e cidade podem ficar salvos apenas no seu navegador; você pode apagá-los limpando os dados do site.</p>
     <h2>Cookies e medição</h2>
-    <p>Usamos o Google Tag Manager para medir visitas e cliques em botões de contato, de forma agregada. Os vídeos do YouTube e o mapa do Google só carregam quando você clica neles.</p>
+    <p>Usamos o Google Tag Manager para medir visitas e cliques em botões de contato, de forma agregada. A medição fica ativa desde a primeira visita e é desligada se você escolher “Recusar” no aviso de cookies: a recusa fica guardada no seu navegador, os cookies de medição são apagados e a ferramenta deixa de ser carregada. Os vídeos do YouTube e o mapa do Google só carregam quando você clica neles.</p>
     <h2>Seus direitos</h2>
     <p>Você pode pedir acesso, correção ou exclusão dos seus dados a qualquer momento pelo e-mail <a href="mailto:${business.email}">${business.email}</a>.</p>
     <h2>Contato</h2>
